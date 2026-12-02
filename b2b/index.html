@@ -163,7 +163,7 @@
     <p class="rv" style="color:var(--cream2);font-size:15px;max-width:560px;margin-bottom:0">Odgovorim v treh dneh. Za hitrejši odziv me pokličite na <a href="tel:+38640758582" style="color:var(--gold)">040 758 582</a>.</p>
 
     <form id="b2b-form" class="b2b-form-wrap"
-        action="https://formsubmit.co/info@romancakes.com"
+        action="https://rc-form.adlerrroman.workers.dev"
         method="POST"
         enctype="multipart/form-data">
 
@@ -248,6 +248,12 @@
 <script src="../assets/site.js" defer></script>
 <script>
 (function(){
+  if(/[?&]napaka=1/.test(location.search)){
+    var nb=document.createElement('div');
+    nb.style.cssText='background:rgba(192,80,50,.12);border:1px solid rgba(192,80,50,.5);border-radius:8px;padding:14px 18px;margin-bottom:20px;color:#e07060;font-size:14px';
+    nb.textContent='Preveritev ni uspela — prosim, izpolnite obrazec znova in rešite CAPTCHA.';
+    var fw=document.querySelector('.b2b-form-wrap');if(fw)fw.prepend(nb);
+  }
   var form = document.getElementById('b2b-form');
   if (!form) return;
   form.addEventListener('submit', function(e){

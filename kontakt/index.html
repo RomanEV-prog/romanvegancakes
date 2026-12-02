@@ -130,7 +130,7 @@
               <p>Naročite <strong>vsaj 10 dni pred prevzemom</strong>, za večja naročila in dogodke <strong>vsaj 3 tedne</strong>. Krajših rokov ne sprejemam. Vprašanja? Pokličite <a href="tel:+38640758582" style="color:var(--gold)">040 758 582</a>.</p>
             </div>
 
-            <form id="order-form" action="https://formsubmit.co/info@romancakes.com" method="POST" enctype="multipart/form-data">
+            <form id="order-form" action="https://rc-form.adlerrroman.workers.dev" method="POST" enctype="multipart/form-data">
               <input type="hidden" name="_subject" value="Novo povpraševanje s spletne strani — Roman's Cakes">
               <input type="hidden" name="_template" value="table">
               <input type="hidden" name="_cc" value="romanvegancakes@gmail.com">
@@ -360,6 +360,14 @@
 (function(){
   var base=location.origin+location.pathname.replace(/[^/]*$/,'');
   document.getElementById('next-url').value=base+'?poslano=1';
+
+  if(/[?&]napaka=1/.test(location.search)){
+    var nb=document.createElement('div');
+    nb.style.cssText='background:rgba(192,80,50,.12);border:1px solid rgba(192,80,50,.5);border-radius:8px;padding:14px 18px;margin-bottom:20px;color:#e07060;font-size:14px';
+    nb.textContent='Preveritev ni uspela — prosim, izpolnite obrazec znova in rešite CAPTCHA.';
+    var fb=document.getElementById('form-body');if(fb)fb.prepend(nb);
+    document.getElementById('obrazec').scrollIntoView({block:'start'});
+  }
 
   if(/[?&]poslano=1/.test(location.search)){
     document.getElementById('form-body').style.display='none';
