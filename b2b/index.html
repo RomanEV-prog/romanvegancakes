@@ -168,7 +168,7 @@
         enctype="multipart/form-data">
 
         <input type="hidden" name="_subject" id="b2b-subject" value="B2B povpraševanje">
-        <input type="hidden" name="_next" value="https://romancakes.com/kontakt/?poslano=1">
+        <input type="hidden" name="_next" value="https://romancakes.com/b2b/?poslano=1">
         <input type="hidden" name="_cc" value="romanvegancakes@gmail.com">
         <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -222,6 +222,13 @@
 
         <button type="submit" class="form-submit">Pošlji povpraševanje →</button>
       </form>
+
+      <div id="b2b-success" style="display:none;text-align:center;padding:60px 24px">
+        <div style="font-size:28px;margin-bottom:16px">✦</div>
+        <h2 style="font-family:var(--fd);font-size:clamp(28px,5vw,42px);font-style:italic;color:var(--gold);margin-bottom:16px">Povpraševanje poslano</h2>
+        <p style="color:var(--cream2);font-size:15px;line-height:1.75;max-width:500px;margin:0 auto 28px">Hvala. Odgovorim v <strong style="color:var(--gold)">treh dneh</strong> s konkretno ponudbo — cene, količine, dobavni roki. Za hitrejši odziv me pokličite na <a href="tel:+38640758582" style="color:var(--gold)">040 758 582</a>.</p>
+        <a href="../ponudba/" class="btn btn-o">Oglejte si ponudbo →</a>
+      </div>
   </div>
 </section>
 
@@ -253,6 +260,11 @@
     nb.style.cssText='background:rgba(192,80,50,.12);border:1px solid rgba(192,80,50,.5);border-radius:8px;padding:14px 18px;margin-bottom:20px;color:#e07060;font-size:14px';
     nb.textContent='Preveritev ni uspela — prosim, izpolnite obrazec znova in rešite CAPTCHA.';
     var fw=document.querySelector('.b2b-form-wrap');if(fw)fw.prepend(nb);
+  }
+  if(/[?&]poslano=1/.test(location.search)){
+    var bf=document.getElementById('b2b-form');if(bf)bf.style.display='none';
+    var bs=document.getElementById('b2b-success');if(bs)bs.style.display='block';
+    var sec=document.getElementById('b2b-obrazec');if(sec)sec.scrollIntoView({block:'start'});
   }
   var form = document.getElementById('b2b-form');
   if (!form) return;
