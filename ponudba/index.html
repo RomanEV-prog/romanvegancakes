@@ -239,7 +239,7 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
       <h2 class="prod-name">Torte brez glutenskih sestavin</h2>
       <p class="prod-desc">Za tiste, ki se izogibajo glutenu: 8 okusov na biskvitu brez glutenskih sestavin. Čokoladna, malina, Bounty, pistacija in nove kombinacije z belo čokolado. Do 10 kosov.</p>
       <div class="prod-tags"><span class="tag tag-v">Brez glutenskih sestavin</span><span class="tag tag-g">100 % rastlinsko</span></div>
-      <div class="prod-price">Za 10 kosov od 45 € · čokoladna 45 € · malina, Bounty 50 € · lešnik–bela čokolada 55 € · pistacija 60 €</div>
+      <div class="prod-price">Za 10 kosov od 45 € · malina čokolada 45 € · čokoladna, Bounty in malina–bela čokolada 50 € · lešnik–bela čokolada 55 € · pistacija 60 €</div>
       <ul class="prod-includes">
         <li>Ob naročilu povejte, da želite brezglutensko izvedbo</li>
         <li>Biskvit brez glutenskih sestavin vsebuje mandlje in orehe; izdelano v obratu s pšenično moko — glejte <a href="#alergeni" style="color:var(--gold)">alergene</a></li>
@@ -278,7 +278,7 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
       <ul class="prod-includes">
         <li>Kokos Cheese Cake — 4,00 €</li>
         <li>Piškot Cheese Cake — 4,00 €</li>
-        <li>Čokoladna (brez glutenskih sestavin) — 4,50 €</li>
+        <li>Čokoladna (brez glutenskih sestavin) — 5,00 €</li>
         <li>Tiramisu — 4,90 €</li>
         <li>Malina — 5,00 €</li>
         <li>Snickers BG (brez glutenskih sestavin) — 5,00 €</li>
@@ -384,15 +384,18 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
         <span class="calc-lbl">1. Okus</span>
         <div class="calc-opts" id="calc-okusi">
 <!-- SYNC:kalkulator-opts -->
-          <div class="calc-opt sel" data-price="4.9">Bounty · Jagoda čok. · Kinder Bueno · Matilda · Maxi King · Višnja · Višnjeva <small style="opacity:.65;font-size:.85em">4,90 €</small></div>
-          <div class="calc-opt" data-price="5.0">Bounty BG · Malina–bela čok. BG · Mango · Snickers <small style="opacity:.65;font-size:.85em">5,00 €</small></div>
-          <div class="calc-opt" data-price="5.5">Jafa · Kinder · Lešnik–bela čok. BG · Malina čok. BG · Pasijonka <small style="opacity:.65;font-size:.85em">5,50 €</small></div>
-          <div class="calc-opt" data-price="6.0">Bela malina · Pistacija · Pistacija BG · Pistacija–bela čok. BG · Pistacija–malina <small style="opacity:.65;font-size:.85em">6,00 €</small></div>
-          <div class="calc-opt" data-price="4.0">Kokos Cheese · Piškot Cheese (kremna) <small style="opacity:.65;font-size:.85em">4,00 €</small></div>
-          <div class="calc-opt" data-price="4.5">Čokoladna BG (kremna) <small style="opacity:.65;font-size:.85em">4,50 €</small></div>
-          <div class="calc-opt" data-price="4.9">Tiramisu (kremna) <small style="opacity:.65;font-size:.85em">4,90 €</small></div>
-          <div class="calc-opt" data-price="5.0">Malina · Snickers BG · Čok.–jagoda BG · Čok.–višnja · Čok.–malina BG (kremna) <small style="opacity:.65;font-size:.85em">5,00 €</small></div>
-          <div class="calc-opt" data-price="5.5">Čok.–malina (kremna) <small style="opacity:.65;font-size:.85em">5,50 €</small></div>
+          <div class="calc-opt sel" data-price="4.90" data-max="12">Bounty · Jagoda čok. · Kinder Bueno · Matilda · Maxi King · Višnja · Višnjeva <small style="opacity:.65;font-size:.85em">4,90 €</small></div>
+          <div class="calc-opt" data-price="5.00" data-max="12">Mango · Snickers <small style="opacity:.65;font-size:.85em">5,00 €</small></div>
+          <div class="calc-opt" data-price="5.50" data-max="12">Jafa · Kinder · Pasijonka <small style="opacity:.65;font-size:.85em">5,50 €</small></div>
+          <div class="calc-opt" data-price="6.00" data-max="12">Bela malina · Pistacija · Pistacija–malina <small style="opacity:.65;font-size:.85em">6,00 €</small></div>
+          <div class="calc-opt" data-price="4.50" data-max="10">Malina čokolada BG <small style="opacity:.65;font-size:.85em">4,50 €</small></div>
+          <div class="calc-opt" data-price="5.00" data-max="10">Bounty BG · Malina–bela čok. BG · Čokoladna BG (kremna) · Snickers BG · Čok.–jagoda BG · Čok.–malina BG (kremna) <small style="opacity:.65;font-size:.85em">5,00 €</small></div>
+          <div class="calc-opt" data-price="5.50" data-max="10">Lešnik–bela čok. BG <small style="opacity:.65;font-size:.85em">5,50 €</small></div>
+          <div class="calc-opt" data-price="6.00" data-max="10">Pistacija BG · Pistacija–bela čok. BG <small style="opacity:.65;font-size:.85em">6,00 €</small></div>
+          <div class="calc-opt" data-price="4.00" data-max="12">Kokos Cheese · Piškot Cheese (kremna) <small style="opacity:.65;font-size:.85em">4,00 €</small></div>
+          <div class="calc-opt" data-price="4.90" data-max="12">Tiramisu (kremna) <small style="opacity:.65;font-size:.85em">4,90 €</small></div>
+          <div class="calc-opt" data-price="5.00" data-max="12">Malina · Čok.–višnja (kremna) <small style="opacity:.65;font-size:.85em">5,00 €</small></div>
+          <div class="calc-opt" data-price="5.50" data-max="12">Čok.–malina (kremna) <small style="opacity:.65;font-size:.85em">5,50 €</small></div>
 <!-- /SYNC:kalkulator-opts -->
         </div>
       </div>
@@ -409,8 +412,8 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
         <label class="calc-chk"><input type="checkbox" id="calc-tisk"><span>Jedilna slika +8 €</span></label>
       </div>
       <div class="calc-result">
-        <div class="calc-price" id="calc-total">45,00 €</div>
-        <div class="calc-breakdown" id="calc-info">10 kosov × 4,50 €<br>Skupaj brez dostave</div>
+        <div class="calc-price" id="calc-total">49,00 €</div>
+        <div class="calc-breakdown" id="calc-info">10 kosov × 4,90 €<br>Skupaj brez dostave</div>
       </div>
       <p style="font-size:11.5px;color:var(--cream3);margin-top:14px;line-height:1.7">Cene so končne (DDV ni obračunan, 94. čl. ZDDV-1). Za lešnikov/orehov biskvit, presne torte in posebno dekoracijo uskladimo ceno ob povpraševanju.</p>
     </div>
@@ -439,14 +442,14 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
     </div>
     <div class="dop rv">
       <div><span>Rezine</span><b>Ista cena kot kos torte</b><p>Posamezne rezine iz vitrine stanejo toliko kot kos iste torte: 4,50–6 €.</p></div>
-      <div><span>Brez glutenskih sestavin</span><b>Torte do 10 kosov</b><p>Čokoladna 4,50 €/kos · čokolada–malina, Bounty, malina–bela čokolada 5 €/kos · lešnik–bela čokolada 5,50 €/kos · pistacija in pistacija–bela čokolada 6 €/kos. Cena velja za vse velikosti do 10 kosov.</p></div>
+      <div><span>Brez glutenskih sestavin</span><b>Torte do 10 kosov</b><p>Malina čokolada 4,50 €/kos · čokoladna, čokolada–malina, Bounty, malina–bela čokolada 5 €/kos · lešnik–bela čokolada 5,50 €/kos · pistacija in pistacija–bela čokolada 6 €/kos. Cena velja za vse velikosti do 10 kosov.</p></div>
 <!-- SYNC:kremne-dop -->
       <div><span>Kremne torte</span><b>4,00–5,50 €/kos</b><p>10 okusov kremnih tort in Cheese Cake (seznam v razdelku Kremne torte). Naročilo vsaj 10 dni vnaprej.</p></div>
 <!-- /SYNC:kremne-dop -->
       <div><span>Presne torte</span><b>Po dogovoru</b><p>Torte brez peke pripravim po dogovoru; ceno in okus uskladimo ob povpraševanju, naročilo vsaj 10 dni vnaprej.</p></div>
       <div><span>Dodatki</span><b>Napis brezplačno · jedilna slika 8 €</b><p>Posebna dekoracija je po dogovoru. Za lešnikov ali orehov biskvit velja doplačilo na celo torto, ki ga uskladimo pred potrditvijo naročila.</p></div>
     </div>
-    <p class="note rv" style="margin-top:20px">Primer osnovne cene: Snickers za 12 kosov = 60 €; čokoladna za 10 kosov = 45 €. Jedilna slika doda 8 € na torto. Cena posebne dekoracije, lešnikovega ali orehovega biskvita ter okusov brez navedene cene je po dogovoru. Dostava se obračuna glede na lokacijo.</p>
+    <p class="note rv" style="margin-top:20px">Primer osnovne cene: Snickers za 12 kosov = 60 €; čokoladna za 10 kosov = 50 €; malina čokolada brez glutenskih sestavin za 10 kosov = 45 €. Jedilna slika doda 8 € na torto. Cena posebne dekoracije, lešnikovega ali orehovega biskvita ter okusov brez navedene cene je po dogovoru. Dostava se obračuna glede na lokacijo.</p>
   </div>
 </section>
 
@@ -505,14 +508,14 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
         <div class="ok-head"><h3>Torte brez glutenskih sestavin</h3><span>10 okusov</span></div>
         <p class="ok-sub">Na biskvitu brez glutenskih sestavin iz mandljev, orehov in kokosa; pripravljam jih do 10 kosov.</p>
         <ul class="ok-list">
-          <li><span class="name">Čokoladna</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="pr">4,50 € / kos</span></span></li>
+          <li><span class="name">Čokoladna</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Bounty BG</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">lešniki</span><span class="tag tag-a">orehi</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Malina–bela čokolada</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Snickers BG</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="tag tag-a">arašidi</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Temna čokolada–jagoda</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Čokolada–malina</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="pr">5,00 € / kos</span></span></li>
           <li><span class="name">Lešnik–bela čokolada</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">lešniki</span><span class="tag tag-a">orehi</span><span class="pr">5,50 € / kos</span></span></li>
-          <li><span class="name">Malina čokolada</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="pr">5,50 € / kos</span></span></li>
+          <li><span class="name">Malina čokolada</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="pr">4,50 € / kos</span></span></li>
           <li><span class="name">Pistacija BG</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="pr">6,00 € / kos</span></span></li>
           <li><span class="name">Pistacija–bela čokolada</span><span class="al"><span class="tag tag-g">brez glutenskih sestavin</span><span class="tag tag-a">soja</span><span class="tag tag-a">mandlji</span><span class="tag tag-a">orehi</span><span class="tag tag-a">pistacija</span><span class="pr">6,00 € / kos</span></span></li>
         </ul>
@@ -593,7 +596,7 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
 <script src="../assets/site.js" defer></script>
 <script>
 (function(){
-  var price = 4.5, kos = 10;
+  var price = 4.9, kos = 10, maxKos = 12;
   function sel(group, el) {
     group.querySelectorAll('.calc-opt').forEach(function(o){ o.classList.remove('sel'); });
     el.classList.add('sel');
@@ -608,13 +611,24 @@ table.cenik{width:100%;border-collapse:separate;border-spacing:2px;min-width:560
     o.addEventListener('click', function(){
       sel(document.getElementById('calc-okusi'), o);
       price = parseFloat(o.dataset.price);
+      maxKos = parseInt(o.dataset.max || '12', 10);
+      if (kos > maxKos) {
+        kos = maxKos;
+        sel(document.getElementById('calc-kosi'), document.getElementById('calc-kosi').querySelector('[data-kos="'+kos+'"]'));
+      }
+      document.getElementById('calc-kosi').querySelectorAll('.calc-opt').forEach(function(size){
+        var unavailable = parseInt(size.dataset.kos, 10) > maxKos;
+        size.style.display = unavailable ? 'none' : '';
+        size.setAttribute('aria-disabled', unavailable ? 'true' : 'false');
+      });
       update();
     });
   });
   document.getElementById('calc-kosi').querySelectorAll('.calc-opt').forEach(function(o){
     o.addEventListener('click', function(){
+      if (parseInt(o.dataset.kos, 10) > maxKos) return;
       sel(document.getElementById('calc-kosi'), o);
-      kos = parseInt(o.dataset.kos);
+      kos = parseInt(o.dataset.kos, 10);
       update();
     });
   });
